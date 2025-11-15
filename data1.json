@@ -1,0 +1,19 @@
+[
+    {
+        "id":1,
+        "Product":"apple"
+    },
+     {
+        "id":2,
+        "Product":"orange"
+    },
+     {
+        "id":3,
+        "Product":"Banana"
+        
+    },
+     {
+        "id":4,
+        "Product":"Pineapple"
+    }
+]
